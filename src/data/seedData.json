@@ -1,0 +1,87 @@
+{
+  "profiles": [
+    { "id": "profile-admin-001", "full_name": "SAFARI Admin", "phone": "+92-300-000-0001", "role": "admin" },
+    { "id": "profile-passenger-001", "full_name": "Amina Khan", "phone": "+92-300-000-0002", "role": "passenger" },
+    { "id": "profile-passenger-002", "full_name": "Bilal Shah", "phone": "+92-300-000-0003", "role": "passenger" },
+    { "id": "profile-passenger-003", "full_name": "Sana Yousaf", "phone": "+92-300-000-0004", "role": "passenger" },
+    { "id": "profile-driver-001", "full_name": "Usman Ali", "phone": "+92-300-000-0005", "role": "driver" },
+    { "id": "profile-driver-002", "full_name": "Hamza Khan", "phone": "+92-300-000-0006", "role": "driver" },
+    { "id": "profile-driver-003", "full_name": "Naveed Ahmad", "phone": "+92-300-000-0007", "role": "driver" },
+    { "id": "profile-driver-004", "full_name": "Farid Gul", "phone": "+92-300-000-0008", "role": "driver" },
+    { "id": "profile-driver-005", "full_name": "Sajid Khan", "phone": "+92-300-000-0009", "role": "driver" },
+    { "id": "profile-driver-006", "full_name": "Waqas Ali", "phone": "+92-300-000-0010", "role": "driver" },
+    { "id": "profile-driver-007", "full_name": "Imran Shah", "phone": "+92-300-000-0011", "role": "driver" },
+    { "id": "profile-driver-008", "full_name": "Zubair Khan", "phone": "+92-300-000-0012", "role": "driver" }
+  ],
+  "drivers": [
+    { "driver_id": "profile-driver-001", "license_no": "PES-LIC-1001", "license_photo_path": "demo/licenses/driver-001.jpg", "approval_status": "approved", "is_online": true, "current_location": { "lat": 34.0197, "lng": 71.5068 } },
+    { "driver_id": "profile-driver-002", "license_no": "PES-LIC-1002", "license_photo_path": "demo/licenses/driver-002.jpg", "approval_status": "approved", "is_online": true, "current_location": { "lat": 34.0121, "lng": 71.4572 } },
+    { "driver_id": "profile-driver-003", "license_no": "PES-LIC-1003", "license_photo_path": "demo/licenses/driver-003.jpg", "approval_status": "approved", "is_online": false, "current_location": { "lat": 34.0044, "lng": 71.5378 } },
+    { "driver_id": "profile-driver-004", "license_no": "PES-LIC-1004", "license_photo_path": "demo/licenses/driver-004.jpg", "approval_status": "pending", "is_online": false, "current_location": { "lat": 34.0028, "lng": 71.5491 } },
+    { "driver_id": "profile-driver-005", "license_no": "PES-LIC-1005", "license_photo_path": "demo/licenses/driver-005.jpg", "approval_status": "approved", "is_online": true, "current_location": { "lat": 34.0073, "lng": 71.4925 } },
+    { "driver_id": "profile-driver-006", "license_no": "PES-LIC-1006", "license_photo_path": "demo/licenses/driver-006.jpg", "approval_status": "pending", "is_online": false, "current_location": { "lat": 34.0242, "lng": 71.4861 } },
+    { "driver_id": "profile-driver-007", "license_no": "PES-LIC-1007", "license_photo_path": "demo/licenses/driver-007.jpg", "approval_status": "rejected", "is_online": false, "current_location": { "lat": 33.9857, "lng": 71.5762 } },
+    { "driver_id": "profile-driver-008", "license_no": "PES-LIC-1008", "license_photo_path": "demo/licenses/driver-008.jpg", "approval_status": "approved", "is_online": false, "current_location": { "lat": 34.0251, "lng": 71.5563 } }
+  ],
+  "vehicles": [
+    { "vehicle_id": "vehicle-001", "driver_id": "profile-driver-001", "plate_no": "PES-1001", "model": "Suzuki Alto", "vehicle_type": "Car" },
+    { "vehicle_id": "vehicle-002", "driver_id": "profile-driver-002", "plate_no": "PES-1002", "model": "Honda CD 70", "vehicle_type": "Bike" },
+    { "vehicle_id": "vehicle-003", "driver_id": "profile-driver-003", "plate_no": "PES-1003", "model": "Qingqi Loader", "vehicle_type": "Rickshaw" },
+    { "vehicle_id": "vehicle-004", "driver_id": "profile-driver-004", "plate_no": "PES-1004", "model": "Toyota Corolla", "vehicle_type": "Car" },
+    { "vehicle_id": "vehicle-005", "driver_id": "profile-driver-005", "plate_no": "PES-1005", "model": "Yamaha YBR 125", "vehicle_type": "Bike" },
+    { "vehicle_id": "vehicle-006", "driver_id": "profile-driver-006", "plate_no": "PES-1006", "model": "Suzuki Ravi Rickshaw", "vehicle_type": "Rickshaw" },
+    { "vehicle_id": "vehicle-007", "driver_id": "profile-driver-007", "plate_no": "PES-1007", "model": "Qingqi Rickshaw", "vehicle_type": "Rickshaw" },
+    { "vehicle_id": "vehicle-008", "driver_id": "profile-driver-008", "plate_no": "PES-1008", "model": "Honda City", "vehicle_type": "Car" }
+  ],
+  "fare_rules": [
+    { "fare_rule_id": "fare-bike-001", "vehicle_type": "Bike", "base_fare": 80, "per_km_rate": 25, "per_min_rate": 3 },
+    { "fare_rule_id": "fare-rickshaw-001", "vehicle_type": "Rickshaw", "base_fare": 120, "per_km_rate": 35, "per_min_rate": 5 },
+    { "fare_rule_id": "fare-car-001", "vehicle_type": "Car", "base_fare": 200, "per_km_rate": 50, "per_min_rate": 8 }
+  ],
+  "rides": [
+    { "ride_id": "ride-001", "passenger_id": "profile-passenger-001", "driver_id": "profile-driver-001", "vehicle_id": "vehicle-001", "fare_rule_id": "fare-car-001", "pickup": { "lat": 34.0187, "lng": 71.5023, "address": "University Town, Peshawar" }, "dropoff": { "lat": 34.0031, "lng": 71.5381, "address": "Saddar Bazaar, Peshawar" }, "distance_km": 4.2, "duration_min": 18, "fare": 554, "status": "completed", "requested_at": "2026-12-29T09:12:00+05:00" },
+    { "ride_id": "ride-002", "passenger_id": "profile-passenger-002", "driver_id": "profile-driver-002", "vehicle_id": "vehicle-002", "fare_rule_id": "fare-bike-001", "pickup": { "lat": 34.0121, "lng": 71.4572, "address": "Hayatabad Phase 3, Peshawar" }, "dropoff": { "lat": 34.0197, "lng": 71.5068, "address": "University Town, Peshawar" }, "distance_km": 3.1, "duration_min": 13, "fare": 197, "status": "completed", "requested_at": "2026-12-28T14:35:00+05:00" },
+    { "ride_id": "ride-003", "passenger_id": "profile-passenger-003", "driver_id": "profile-driver-003", "vehicle_id": "vehicle-003", "fare_rule_id": "fare-rickshaw-001", "pickup": { "lat": 34.0059, "lng": 71.5723, "address": "Qissa Khwani Bazaar, Peshawar" }, "dropoff": { "lat": 34.0121, "lng": 71.4572, "address": "Hayatabad, Peshawar" }, "distance_km": 6.4, "duration_min": 25, "fare": 469, "status": "completed", "requested_at": "2026-12-27T11:05:00+05:00" },
+    { "ride_id": "ride-004", "passenger_id": "profile-passenger-001", "driver_id": "profile-driver-005", "vehicle_id": "vehicle-005", "fare_rule_id": "fare-bike-001", "pickup": { "lat": 34.0073, "lng": 71.4925, "address": "Board Bazaar, Peshawar" }, "dropoff": { "lat": 34.0151, "lng": 71.5249, "address": "Peshawar City Centre" }, "distance_km": 2, "duration_min": 8, "fare": 0, "status": "cancelled", "requested_at": "2026-12-26T08:40:00+05:00" },
+    { "ride_id": "ride-005", "passenger_id": "profile-passenger-002", "driver_id": "profile-driver-005", "vehicle_id": "vehicle-005", "fare_rule_id": "fare-bike-001", "pickup": { "lat": 34.0151, "lng": 71.5249, "address": "Peshawar City Centre" }, "dropoff": { "lat": 34.0028, "lng": 71.5491, "address": "Peshawar Cantt" }, "distance_km": 2.5, "duration_min": 10, "fare": 173, "status": "completed", "requested_at": "2026-12-25T17:20:00+05:00" },
+    { "ride_id": "ride-006", "passenger_id": "profile-passenger-003", "driver_id": "profile-driver-001", "vehicle_id": "vehicle-001", "fare_rule_id": "fare-car-001", "pickup": { "lat": 34.0197, "lng": 71.5068, "address": "University Town, Peshawar" }, "dropoff": { "lat": 34.0242, "lng": 71.4861, "address": "Board Bazaar, Peshawar" }, "distance_km": 5.7, "duration_min": 22, "fare": 661, "status": "completed", "requested_at": "2026-12-24T13:15:00+05:00" },
+    { "ride_id": "ride-007", "passenger_id": "profile-passenger-001", "driver_id": "profile-driver-003", "vehicle_id": "vehicle-003", "fare_rule_id": "fare-rickshaw-001", "pickup": { "lat": 34.0031, "lng": 71.5381, "address": "Saddar Bazaar, Peshawar" }, "dropoff": { "lat": 34.0059, "lng": 71.5723, "address": "Qissa Khwani Bazaar, Peshawar" }, "distance_km": 3.8, "duration_min": 16, "fare": 333, "status": "completed", "requested_at": "2026-12-23T10:50:00+05:00" },
+    { "ride_id": "ride-008", "passenger_id": "profile-passenger-002", "driver_id": "profile-driver-005", "vehicle_id": "vehicle-005", "fare_rule_id": "fare-bike-001", "pickup": { "lat": 33.9857, "lng": 71.5762, "address": "Kohat Road, Peshawar" }, "dropoff": { "lat": 34.0197, "lng": 71.5068, "address": "University Town, Peshawar" }, "distance_km": 7.2, "duration_min": 28, "fare": 344, "status": "completed", "requested_at": "2026-12-22T16:05:00+05:00" },
+    { "ride_id": "ride-009", "passenger_id": "profile-passenger-003", "driver_id": "profile-driver-008", "vehicle_id": "vehicle-008", "fare_rule_id": "fare-car-001", "pickup": { "lat": 34.0028, "lng": 71.5491, "address": "Peshawar Cantt" }, "dropoff": { "lat": 34.0242, "lng": 71.4861, "address": "Board Bazaar, Peshawar" }, "distance_km": 4.1, "duration_min": 20, "fare": 565, "status": "completed", "requested_at": "2026-12-21T12:25:00+05:00" },
+    { "ride_id": "ride-010", "passenger_id": "profile-passenger-001", "driver_id": "profile-driver-003", "vehicle_id": "vehicle-003", "fare_rule_id": "fare-rickshaw-001", "pickup": { "lat": 34.0151, "lng": 71.5249, "address": "Peshawar City Centre" }, "dropoff": { "lat": 34.0121, "lng": 71.4572, "address": "Hayatabad, Peshawar" }, "distance_km": 5.5, "duration_min": 21, "fare": 0, "status": "cancelled", "requested_at": "2026-12-20T19:10:00+05:00" }
+  ],
+  "payments": [
+    { "payment_id": "payment-001", "ride_id": "ride-001", "amount": 554, "method": "cash", "status": "paid" },
+    { "payment_id": "payment-002", "ride_id": "ride-002", "amount": 197, "method": "cash", "status": "paid" },
+    { "payment_id": "payment-003", "ride_id": "ride-003", "amount": 469, "method": "cash", "status": "paid" },
+    { "payment_id": "payment-004", "ride_id": "ride-004", "amount": 0, "method": "cash", "status": "unpaid" },
+    { "payment_id": "payment-005", "ride_id": "ride-005", "amount": 173, "method": "cash", "status": "paid" },
+    { "payment_id": "payment-006", "ride_id": "ride-006", "amount": 661, "method": "cash", "status": "paid" },
+    { "payment_id": "payment-007", "ride_id": "ride-007", "amount": 333, "method": "cash", "status": "paid" },
+    { "payment_id": "payment-008", "ride_id": "ride-008", "amount": 344, "method": "cash", "status": "paid" },
+    { "payment_id": "payment-009", "ride_id": "ride-009", "amount": 565, "method": "cash", "status": "paid" },
+    { "payment_id": "payment-010", "ride_id": "ride-010", "amount": 0, "method": "cash", "status": "unpaid" }
+  ],
+  "ratings": [
+    { "rating_id": "rating-001", "ride_id": "ride-001", "given_by": "profile-passenger-001", "score": 5, "comment": "Polite driver and smooth ride." },
+    { "rating_id": "rating-002", "ride_id": "ride-002", "given_by": "profile-passenger-002", "score": 4, "comment": "Reached on time." },
+    { "rating_id": "rating-003", "ride_id": "ride-003", "given_by": "profile-passenger-003", "score": 5, "comment": "Comfortable trip." },
+    { "rating_id": "rating-004", "ride_id": "ride-005", "given_by": "profile-passenger-002", "score": 4, "comment": "Good service." },
+    { "rating_id": "rating-005", "ride_id": "ride-006", "given_by": "profile-passenger-003", "score": 5, "comment": "Clean car and careful driving." },
+    { "rating_id": "rating-006", "ride_id": "ride-009", "given_by": "profile-passenger-003", "score": 3, "comment": "The trip was fine." }
+  ],
+  "complaints": [
+    { "complaint_id": "complaint-001", "ride_id": "ride-007", "raised_by": "profile-passenger-001", "description": "The pickup was later than expected.", "status": "resolved" },
+    { "complaint_id": "complaint-002", "ride_id": "ride-009", "raised_by": "profile-passenger-003", "description": "Please review the route taken.", "status": "open" }
+  ],
+  "map_preview": {
+    "center": [34.0151, 71.5249],
+    "zoom": 13,
+    "route": [[34.0187, 71.5023], [34.0155, 71.5124], [34.0124, 71.5248], [34.0087, 71.5357]],
+    "places": [
+      { "name": "University Town", "position": [34.0187, 71.5023], "color": "#c66345" },
+      { "name": "Saddar", "position": [34.0087, 71.5357], "color": "#4b8069" },
+      { "name": "City centre", "position": [34.0151, 71.5249], "color": "#d2a63f" }
+    ]
+  }
+}
